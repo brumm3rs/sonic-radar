@@ -3,7 +3,7 @@
     "name": "SONIC RADAR / THE NOISE INDEX",
     "origin": "Maastricht",
     "seededAt": "2026-11-02",
-    "updatedAt": "2026-12-02T02:52:06+00:00",
+    "updatedAt": "2026-12-02T14:50:04+00:00",
     "sourcesChecked": 3,
     "mode": "automated scan",
     "notes": "Curated cross-border starting feed checked against official venue/promoter announcements on 02 Nov 2026. NL, BE and DE events included. Prices and ticket status are snapshots; always recheck the original page.",
@@ -1075,6 +1075,31 @@
       "fit": "QOTSA",
       "why": "Dirty bluesy garage riffing and raw amplified energy; a reliable detour for the QOTSA side.",
       "palette": "rust"
+    },
+    {
+      "id": "scan-fbbc0f6b504f4",
+      "title": "HOTLINE presents NewTone (All Night Long)",
+      "date": "2027-03-27",
+      "time": "23:00",
+      "city": "Maastricht",
+      "venue": "Complex",
+      "country": "NL",
+      "category": "trance",
+      "styles": [
+        "hard house",
+        "trance"
+      ],
+      "artists": [
+        "HOTLINE presents NewTone (All Night Long)"
+      ],
+      "type": "club",
+      "url": "https://complexmaastricht.nl/agenda/hotline-27-03-27",
+      "status": "on-sale",
+      "note": "Matched from the official venue announcement; check the event page for the complete lineup.",
+      "source": "Complex",
+      "curated": false,
+      "firstSeen": "2026-12-02",
+      "lastVerified": "2026-12-02"
     },
     {
       "id": "westside-cowboy-trix-2027-03-31",
