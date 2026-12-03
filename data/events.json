@@ -3,7 +3,7 @@
     "name": "SONIC RADAR / THE NOISE INDEX",
     "origin": "Maastricht",
     "seededAt": "2026-11-02",
-    "updatedAt": "2026-12-02T14:50:04+00:00",
+    "updatedAt": "2026-12-03T03:04:05+00:00",
     "sourcesChecked": 3,
     "mode": "automated scan",
     "notes": "Curated cross-border starting feed checked against official venue/promoter announcements on 02 Nov 2026. NL, BE and DE events included. Prices and ticket status are snapshots; always recheck the original page.",
@@ -16,59 +16,6 @@
     ]
   },
   "events": [
-    {
-      "id": "portland-rosie-stuart-2026-12-02",
-      "title": "Portland + Rosie Stuart",
-      "date": "2026-12-02",
-      "time": "20:00",
-      "city": "Eindhoven",
-      "venue": "Effenaar",
-      "category": "rock",
-      "styles": [
-        "dream pop",
-        "indie"
-      ],
-      "artists": [
-        "Portland",
-        "Rosie Stuart"
-      ],
-      "url": "https://www.effenaar.nl/agenda/portland-2dec",
-      "status": "on-sale",
-      "type": "gig",
-      "note": "Dream-pop atmosphere; softer than Her New Knife.",
-      "source": "Effenaar",
-      "country": "NL",
-      "curated": true,
-      "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-02",
-      "fit": "HER NEW KNIFE",
-      "why": "A softer dream-pop/indie detour if you like the melodic fog more than the distorted edges.",
-      "palette": "silver"
-    },
-    {
-      "id": "scan-74e1e3d69821d",
-      "title": "Davina Michelle | extra show",
-      "date": "2026-12-02",
-      "time": "20:15",
-      "city": "Eindhoven",
-      "venue": "Effenaar",
-      "country": "NL",
-      "category": "rock",
-      "styles": [
-        "indie"
-      ],
-      "artists": [
-        "Davina Michelle | extra show"
-      ],
-      "type": "gig",
-      "url": "https://effenaar.nl/agenda/davina-michelle-extra-show",
-      "status": "low-tickets",
-      "note": "Matched from the official venue announcement; check the event page for the complete lineup.",
-      "source": "Effenaar",
-      "curated": false,
-      "firstSeen": "2026-11-20",
-      "lastVerified": "2026-11-27"
-    },
     {
       "id": "scan-7e5fdfd2b208c",
       "title": "Davina Michelle",
@@ -116,7 +63,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-03"
     },
     {
       "id": "kadavar-aachen-2026-12-06",
@@ -172,7 +119,7 @@
       "source": "Muziekgieterij",
       "curated": false,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-03"
     },
     {
       "id": "internet-girl-trix-2026-12-09",
@@ -227,7 +174,7 @@
       "source": "Muziekgieterij",
       "curated": false,
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-03"
     },
     {
       "id": "high-hi-2026-12-10",
@@ -281,7 +228,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-02",
+      "lastVerified": "2026-12-03",
       "fit": "ARMAN JOHN",
       "why": "A dedicated trance / hard-house / groove night with the bouncing energy of Arman John’s club sets.",
       "palette": "peach"
@@ -308,7 +255,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-11-20",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-03"
     },
     {
       "id": "cowboyy-trix-2026-12-17",
@@ -366,7 +313,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-02",
+      "lastVerified": "2026-12-03",
       "fit": "ARMAN JOHN",
       "why": "A looser crossover: Mall Grab leans house/techno rather than Arman John’s faster acid-trance sound.",
       "palette": "peach",
@@ -614,7 +561,7 @@
       "source": "Muziekgieterij",
       "curated": false,
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-03"
     },
     {
       "id": "scan-5c696c0c0c6a0",
@@ -662,7 +609,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-03"
     },
     {
       "id": "gallus-2027-01-28",
@@ -792,7 +739,7 @@
       "source": "Complex",
       "curated": false,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-03"
     },
     {
       "id": "bettie-serveert-2027-02-20",
@@ -930,7 +877,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-02",
+      "lastVerified": "2026-12-03",
       "fit": "HER NEW KNIFE",
       "why": "Dreamy shoegaze guitar washes and melancholy; a prettier, less abrasive cousin of Her New Knife.",
       "palette": "silver"
@@ -989,7 +936,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-02",
+      "lastVerified": "2026-12-03",
       "fit": "PIXIES",
       "why": "Restless post-punk, jagged guitar attacks and immediate garage-rock energy.",
       "palette": "cobalt"
@@ -1017,7 +964,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-02",
+      "lastVerified": "2026-12-03",
       "fit": "PIXIES",
       "why": "Shapeshifting indie / alternative rock with unexpected changes in energy and structure.",
       "palette": "cobalt"
@@ -1046,7 +993,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-03"
     },
     {
       "id": "black-box-revelation-2027-03-20",
@@ -1099,7 +1046,7 @@
       "source": "Complex",
       "curated": false,
       "firstSeen": "2026-12-02",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-03"
     },
     {
       "id": "westside-cowboy-trix-2027-03-31",
@@ -1153,7 +1100,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-03"
     },
     {
       "id": "scan-5f0cf2ca180d3",
@@ -1252,7 +1199,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-12-01",
-      "lastVerified": "2026-12-02"
+      "lastVerified": "2026-12-03"
     },
     {
       "id": "scan-e7e3781465591",
