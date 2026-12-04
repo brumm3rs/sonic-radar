@@ -3,7 +3,7 @@
     "name": "SONIC RADAR / THE NOISE INDEX",
     "origin": "Maastricht",
     "seededAt": "2026-11-02",
-    "updatedAt": "2026-12-03T03:04:05+00:00",
+    "updatedAt": "2026-12-04T08:06:37+00:00",
     "sourcesChecked": 3,
     "mode": "automated scan",
     "notes": "Curated cross-border starting feed checked against official venue/promoter announcements on 02 Nov 2026. NL, BE and DE events included. Prices and ticket status are snapshots; always recheck the original page.",
@@ -16,30 +16,6 @@
     ]
   },
   "events": [
-    {
-      "id": "scan-7e5fdfd2b208c",
-      "title": "Davina Michelle",
-      "date": "2026-12-03",
-      "time": "20:15",
-      "city": "Eindhoven",
-      "venue": "Effenaar",
-      "country": "NL",
-      "category": "rock",
-      "styles": [
-        "indie"
-      ],
-      "artists": [
-        "Davina Michelle"
-      ],
-      "type": "gig",
-      "url": "https://effenaar.nl/agenda/davina-michelle",
-      "status": "sold-out",
-      "note": "Matched from the official venue announcement; check the event page for the complete lineup.",
-      "source": "Effenaar",
-      "curated": false,
-      "firstSeen": "2026-11-20",
-      "lastVerified": "2026-11-27"
-    },
     {
       "id": "scan-742c4affd3c35",
       "title": "NAFT",
@@ -63,7 +39,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-12-03"
+      "lastVerified": "2026-12-04"
     },
     {
       "id": "kadavar-aachen-2026-12-06",
@@ -119,7 +95,7 @@
       "source": "Muziekgieterij",
       "curated": false,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-03"
+      "lastVerified": "2026-12-04"
     },
     {
       "id": "internet-girl-trix-2026-12-09",
@@ -174,7 +150,7 @@
       "source": "Muziekgieterij",
       "curated": false,
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-12-03"
+      "lastVerified": "2026-12-04"
     },
     {
       "id": "high-hi-2026-12-10",
@@ -228,7 +204,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-04",
       "fit": "ARMAN JOHN",
       "why": "A dedicated trance / hard-house / groove night with the bouncing energy of Arman John’s club sets.",
       "palette": "peach"
@@ -255,7 +231,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-11-20",
-      "lastVerified": "2026-12-03"
+      "lastVerified": "2026-12-04"
     },
     {
       "id": "cowboyy-trix-2026-12-17",
@@ -313,7 +289,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-04",
       "fit": "ARMAN JOHN",
       "why": "A looser crossover: Mall Grab leans house/techno rather than Arman John’s faster acid-trance sound.",
       "palette": "peach",
@@ -561,7 +537,7 @@
       "source": "Muziekgieterij",
       "curated": false,
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-12-03"
+      "lastVerified": "2026-12-04"
     },
     {
       "id": "scan-5c696c0c0c6a0",
@@ -609,7 +585,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-03"
+      "lastVerified": "2026-12-04"
     },
     {
       "id": "gallus-2027-01-28",
@@ -663,7 +639,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-02",
+      "lastVerified": "2026-12-04",
       "fit": "PIXIES",
       "why": "Baggy/alternative rock history and unruly guitars rather than shoegaze; adjacent to your classic alt-rock reference.",
       "palette": "cobalt"
@@ -739,7 +715,7 @@
       "source": "Complex",
       "curated": false,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-03"
+      "lastVerified": "2026-12-04"
     },
     {
       "id": "bettie-serveert-2027-02-20",
@@ -877,7 +853,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-04",
       "fit": "HER NEW KNIFE",
       "why": "Dreamy shoegaze guitar washes and melancholy; a prettier, less abrasive cousin of Her New Knife.",
       "palette": "silver"
@@ -936,7 +912,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-04",
       "fit": "PIXIES",
       "why": "Restless post-punk, jagged guitar attacks and immediate garage-rock energy.",
       "palette": "cobalt"
@@ -964,7 +940,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-03",
+      "lastVerified": "2026-12-04",
       "fit": "PIXIES",
       "why": "Shapeshifting indie / alternative rock with unexpected changes in energy and structure.",
       "palette": "cobalt"
@@ -993,7 +969,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-12-03"
+      "lastVerified": "2026-12-04"
     },
     {
       "id": "black-box-revelation-2027-03-20",
@@ -1046,7 +1022,7 @@
       "source": "Complex",
       "curated": false,
       "firstSeen": "2026-12-02",
-      "lastVerified": "2026-12-03"
+      "lastVerified": "2026-12-04"
     },
     {
       "id": "westside-cowboy-trix-2027-03-31",
@@ -1100,7 +1076,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-03"
+      "lastVerified": "2026-12-04"
     },
     {
       "id": "scan-5f0cf2ca180d3",
@@ -1199,7 +1175,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-12-01",
-      "lastVerified": "2026-12-03"
+      "lastVerified": "2026-12-04"
     },
     {
       "id": "scan-e7e3781465591",
