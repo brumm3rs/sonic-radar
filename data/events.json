@@ -3,7 +3,7 @@
     "name": "SONIC RADAR / THE NOISE INDEX",
     "origin": "Maastricht",
     "seededAt": "2026-11-02",
-    "updatedAt": "2026-12-08T02:27:39+00:00",
+    "updatedAt": "2026-12-08T23:42:18+00:00",
     "sourcesChecked": 3,
     "mode": "automated scan",
     "notes": "Curated cross-border starting feed checked against official venue/promoter announcements on 02 Nov 2026. NL, BE and DE events included. Prices and ticket status are snapshots; always recheck the original page.",
@@ -456,7 +456,7 @@
       "source": "Muziekgieterij",
       "curated": false,
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-08"
     },
     {
       "id": "scan-5c696c0c0c6a0",
@@ -745,6 +745,30 @@
       "palette": "silver"
     },
     {
+      "id": "scan-839669ce6e435",
+      "title": "Claydrum presents 999999999 / EMILIJA / Annasnel",
+      "date": "2027-03-05",
+      "time": "23:00",
+      "city": "Maastricht",
+      "venue": "Complex",
+      "country": "NL",
+      "category": "techno",
+      "styles": [
+        "techno"
+      ],
+      "artists": [
+        "Claydrum presents 999999999 / EMILIJA / Annasnel"
+      ],
+      "type": "club",
+      "url": "https://complexmaastricht.nl/agenda/claydrum-05-03-27",
+      "status": "on-sale",
+      "note": "Matched from the official venue announcement; check the event page for the complete lineup.",
+      "source": "Complex",
+      "curated": false,
+      "firstSeen": "2026-12-08",
+      "lastVerified": "2026-12-08"
+    },
+    {
       "id": "slomosa-2027-03-07",
       "title": "Slomosa",
       "date": "2027-03-07",
@@ -941,6 +965,32 @@
       "fit": "QOTSA",
       "why": "Dirty bluesy garage riffing and raw amplified energy; a reliable detour for the QOTSA side.",
       "palette": "rust"
+    },
+    {
+      "id": "scan-4ac297fd06ea2",
+      "title": "Droom Dit",
+      "date": "2027-03-25",
+      "time": "20:00",
+      "city": "Eindhoven",
+      "venue": "Effenaar",
+      "country": "NL",
+      "category": "rock",
+      "styles": [
+        "post-punk",
+        "indie rock",
+        "indie"
+      ],
+      "artists": [
+        "Droom Dit"
+      ],
+      "type": "gig",
+      "url": "https://effenaar.nl/agenda/droom-dit-25mrt",
+      "status": "on-sale",
+      "note": "Matched from the official venue announcement; check the event page for the complete lineup.",
+      "source": "Effenaar",
+      "curated": false,
+      "firstSeen": "2026-12-08",
+      "lastVerified": "2026-12-08"
     },
     {
       "id": "scan-fbbc0f6b504f4",
