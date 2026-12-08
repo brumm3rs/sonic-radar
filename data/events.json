@@ -3,7 +3,7 @@
     "name": "SONIC RADAR / THE NOISE INDEX",
     "origin": "Maastricht",
     "seededAt": "2026-11-02",
-    "updatedAt": "2026-12-07T08:46:04+00:00",
+    "updatedAt": "2026-12-08T02:27:39+00:00",
     "sourcesChecked": 3,
     "mode": "automated scan",
     "notes": "Curated cross-border starting feed checked against official venue/promoter announcements on 02 Nov 2026. NL, BE and DE events included. Prices and ticket status are snapshots; always recheck the original page.",
@@ -16,30 +16,6 @@
     ]
   },
   "events": [
-    {
-      "id": "scan-dd276e7eb58dd",
-      "title": "Belle &amp; Sebastian",
-      "date": "2026-12-07",
-      "time": "19:00",
-      "city": "Maastricht",
-      "venue": "Muziekgieterij",
-      "country": "NL",
-      "category": "rock",
-      "styles": [
-        "indie"
-      ],
-      "artists": [
-        "Belle &amp; Sebastian"
-      ],
-      "type": "gig",
-      "url": "https://muziekgieterij.nl/event/belle-sebastian-2026-12-07/",
-      "status": "on-sale",
-      "note": "Matched from the official venue announcement; check the event page for the complete lineup.",
-      "source": "Muziekgieterij",
-      "curated": false,
-      "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-06"
-    },
     {
       "id": "internet-girl-trix-2026-12-09",
       "title": "Internet Girl",
@@ -93,7 +69,7 @@
       "source": "Muziekgieterij",
       "curated": false,
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-12-06"
+      "lastVerified": "2026-12-08"
     },
     {
       "id": "high-hi-2026-12-10",
@@ -147,7 +123,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-08",
       "fit": "ARMAN JOHN",
       "why": "A dedicated trance / hard-house / groove night with the bouncing energy of Arman John’s club sets.",
       "palette": "peach"
@@ -174,7 +150,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-11-20",
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-08"
     },
     {
       "id": "cowboyy-trix-2026-12-17",
@@ -232,7 +208,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-08",
       "fit": "ARMAN JOHN",
       "why": "A looser crossover: Mall Grab leans house/techno rather than Arman John’s faster acid-trance sound.",
       "palette": "peach",
@@ -528,7 +504,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-08"
     },
     {
       "id": "gallus-2027-01-28",
@@ -553,7 +529,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-08",
       "fit": "PIXIES",
       "why": "Angular garage punk with direct, wiry live energy. A punchier fit for the Pixies side of your taste.",
       "palette": "cobalt"
@@ -633,7 +609,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-12-06",
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-08"
     },
     {
       "id": "scan-ffd0f251466b8",
@@ -682,7 +658,7 @@
       "source": "Complex",
       "curated": false,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-08"
     },
     {
       "id": "bettie-serveert-2027-02-20",
@@ -820,7 +796,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-08",
       "fit": "HER NEW KNIFE",
       "why": "Dreamy shoegaze guitar washes and melancholy; a prettier, less abrasive cousin of Her New Knife.",
       "palette": "silver"
@@ -879,7 +855,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-08",
       "fit": "PIXIES",
       "why": "Restless post-punk, jagged guitar attacks and immediate garage-rock energy.",
       "palette": "cobalt"
@@ -907,7 +883,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-08",
       "fit": "PIXIES",
       "why": "Shapeshifting indie / alternative rock with unexpected changes in energy and structure.",
       "palette": "cobalt"
@@ -936,7 +912,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-08"
     },
     {
       "id": "black-box-revelation-2027-03-20",
@@ -989,7 +965,7 @@
       "source": "Complex",
       "curated": false,
       "firstSeen": "2026-12-02",
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-08"
     },
     {
       "id": "westside-cowboy-trix-2027-03-31",
@@ -1043,7 +1019,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-08"
     },
     {
       "id": "scan-5f0cf2ca180d3",
@@ -1067,7 +1043,7 @@
       "source": "Muziekgieterij",
       "curated": false,
       "firstSeen": "2026-11-19",
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-08"
     },
     {
       "id": "scan-518f83cf06a0c",
@@ -1092,7 +1068,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-11-15",
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-08"
     },
     {
       "id": "scan-8e2b56f72c0ce",
@@ -1142,7 +1118,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-12-01",
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-08"
     },
     {
       "id": "scan-e7e3781465591",
