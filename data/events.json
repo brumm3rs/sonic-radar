@@ -3,7 +3,7 @@
     "name": "SONIC RADAR / THE NOISE INDEX",
     "origin": "Maastricht",
     "seededAt": "2026-11-02",
-    "updatedAt": "2026-12-08T23:42:18+00:00",
+    "updatedAt": "2026-12-09T11:51:05+00:00",
     "sourcesChecked": 3,
     "mode": "automated scan",
     "notes": "Curated cross-border starting feed checked against official venue/promoter announcements on 02 Nov 2026. NL, BE and DE events included. Prices and ticket status are snapshots; always recheck the original page.",
@@ -123,7 +123,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-08",
+      "lastVerified": "2026-12-09",
       "fit": "ARMAN JOHN",
       "why": "A dedicated trance / hard-house / groove night with the bouncing energy of Arman John’s club sets.",
       "palette": "peach"
@@ -150,7 +150,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-11-20",
-      "lastVerified": "2026-12-08"
+      "lastVerified": "2026-12-09"
     },
     {
       "id": "cowboyy-trix-2026-12-17",
@@ -208,7 +208,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-08",
+      "lastVerified": "2026-12-09",
       "fit": "ARMAN JOHN",
       "why": "A looser crossover: Mall Grab leans house/techno rather than Arman John’s faster acid-trance sound.",
       "palette": "peach",
@@ -456,7 +456,32 @@
       "source": "Muziekgieterij",
       "curated": false,
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-12-08"
+      "lastVerified": "2026-12-09"
+    },
+    {
+      "id": "scan-969aa3251bc16",
+      "title": "HOTLINE presents Azzurro / Luca vd Hombergh / Kellar / Keykey",
+      "date": "2027-01-22",
+      "time": "23:00",
+      "city": "Maastricht",
+      "venue": "Complex",
+      "country": "NL",
+      "category": "trance",
+      "styles": [
+        "hard house",
+        "trance"
+      ],
+      "artists": [
+        "HOTLINE presents Azzurro / Luca vd Hombergh / Kellar / Keykey"
+      ],
+      "type": "club",
+      "url": "https://complexmaastricht.nl/agenda/hotline-22-01-27",
+      "status": "on-sale",
+      "note": "Matched from the official venue announcement; check the event page for the complete lineup.",
+      "source": "Complex",
+      "curated": false,
+      "firstSeen": "2026-12-09",
+      "lastVerified": "2026-12-09"
     },
     {
       "id": "scan-5c696c0c0c6a0",
@@ -504,7 +529,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-08"
+      "lastVerified": "2026-12-09"
     },
     {
       "id": "gallus-2027-01-28",
@@ -529,7 +554,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-08",
+      "lastVerified": "2026-12-09",
       "fit": "PIXIES",
       "why": "Angular garage punk with direct, wiry live energy. A punchier fit for the Pixies side of your taste.",
       "palette": "cobalt"
@@ -609,7 +634,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-12-06",
-      "lastVerified": "2026-12-08"
+      "lastVerified": "2026-12-09"
     },
     {
       "id": "scan-ffd0f251466b8",
@@ -658,7 +683,7 @@
       "source": "Complex",
       "curated": false,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-08"
+      "lastVerified": "2026-12-09"
     },
     {
       "id": "bettie-serveert-2027-02-20",
@@ -766,7 +791,7 @@
       "source": "Complex",
       "curated": false,
       "firstSeen": "2026-12-08",
-      "lastVerified": "2026-12-08"
+      "lastVerified": "2026-12-09"
     },
     {
       "id": "slomosa-2027-03-07",
@@ -820,7 +845,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-08",
+      "lastVerified": "2026-12-09",
       "fit": "HER NEW KNIFE",
       "why": "Dreamy shoegaze guitar washes and melancholy; a prettier, less abrasive cousin of Her New Knife.",
       "palette": "silver"
@@ -879,7 +904,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-08",
+      "lastVerified": "2026-12-09",
       "fit": "PIXIES",
       "why": "Restless post-punk, jagged guitar attacks and immediate garage-rock energy.",
       "palette": "cobalt"
@@ -907,7 +932,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-08",
+      "lastVerified": "2026-12-09",
       "fit": "PIXIES",
       "why": "Shapeshifting indie / alternative rock with unexpected changes in energy and structure.",
       "palette": "cobalt"
@@ -967,6 +992,30 @@
       "palette": "rust"
     },
     {
+      "id": "scan-c7e16e54e5683",
+      "title": "Sex Mask",
+      "date": "2027-03-22",
+      "time": "19:00",
+      "city": "Maastricht",
+      "venue": "Muziekgieterij",
+      "country": "NL",
+      "category": "rock",
+      "styles": [
+        "post-punk"
+      ],
+      "artists": [
+        "Sex Mask"
+      ],
+      "type": "gig",
+      "url": "https://muziekgieterij.nl/event/sex-mask-2027-03-22/",
+      "status": "on-sale",
+      "note": "Matched from the official venue announcement; check the event page for the complete lineup.",
+      "source": "Muziekgieterij",
+      "curated": false,
+      "firstSeen": "2026-12-09",
+      "lastVerified": "2026-12-09"
+    },
+    {
       "id": "scan-4ac297fd06ea2",
       "title": "Droom Dit",
       "date": "2027-03-25",
@@ -990,7 +1039,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-12-08",
-      "lastVerified": "2026-12-08"
+      "lastVerified": "2026-12-09"
     },
     {
       "id": "scan-fbbc0f6b504f4",
@@ -1015,7 +1064,7 @@
       "source": "Complex",
       "curated": false,
       "firstSeen": "2026-12-02",
-      "lastVerified": "2026-12-08"
+      "lastVerified": "2026-12-09"
     },
     {
       "id": "westside-cowboy-trix-2027-03-31",
@@ -1069,7 +1118,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-08"
+      "lastVerified": "2026-12-09"
     },
     {
       "id": "scan-5f0cf2ca180d3",
@@ -1118,7 +1167,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-11-15",
-      "lastVerified": "2026-12-08"
+      "lastVerified": "2026-12-09"
     },
     {
       "id": "scan-8e2b56f72c0ce",
@@ -1168,7 +1217,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-12-01",
-      "lastVerified": "2026-12-08"
+      "lastVerified": "2026-12-09"
     },
     {
       "id": "scan-e7e3781465591",
