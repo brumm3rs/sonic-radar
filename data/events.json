@@ -3,7 +3,7 @@
     "name": "SONIC RADAR / THE NOISE INDEX",
     "origin": "Maastricht",
     "seededAt": "2026-11-02",
-    "updatedAt": "2026-12-10T03:28:29+00:00",
+    "updatedAt": "2026-12-11T06:03:04+00:00",
     "sourcesChecked": 3,
     "mode": "automated scan",
     "notes": "Curated cross-border starting feed checked against official venue/promoter announcements on 02 Nov 2026. NL, BE and DE events included. Prices and ticket status are snapshots; always recheck the original page.",
@@ -16,58 +16,6 @@
     ]
   },
   "events": [
-    {
-      "id": "scan-783dfab81d4db",
-      "title": "Prins S. en De Geit",
-      "date": "2026-12-10",
-      "time": "19:00",
-      "city": "Maastricht",
-      "venue": "Muziekgieterij",
-      "country": "NL",
-      "category": "trance",
-      "styles": [
-        "trance"
-      ],
-      "artists": [
-        "Prins S. en De Geit"
-      ],
-      "type": "club",
-      "url": "https://muziekgieterij.nl/event/prins-s-en-de-geit-2026-12-10/",
-      "status": "on-sale",
-      "note": "Matched from the official venue announcement; check the event page for the complete lineup.",
-      "source": "Muziekgieterij",
-      "curated": false,
-      "firstSeen": "2026-11-07",
-      "lastVerified": "2026-12-10"
-    },
-    {
-      "id": "high-hi-2026-12-10",
-      "title": "High Hi",
-      "date": "2026-12-10",
-      "time": "20:00",
-      "city": "Heerlen",
-      "venue": "Nieuwe Nor",
-      "category": "rock",
-      "styles": [
-        "indie rock",
-        "alternative"
-      ],
-      "artists": [
-        "High Hi"
-      ],
-      "url": "https://nieuwenor.nl/programma/2026/12/10/high-hi",
-      "status": "on-sale",
-      "type": "gig",
-      "note": "Belgian indie with restless guitar energy.",
-      "source": "Nieuwe Nor",
-      "country": "NL",
-      "curated": true,
-      "firstSeen": "2026-11-02",
-      "lastVerified": "2026-11-02",
-      "fit": "PIXIES",
-      "why": "Hooky alternative guitars and loud dynamics. A gentler, more pop-forward take on the alt-rock axis.",
-      "palette": "cobalt"
-    },
     {
       "id": "hotline-kyle-starkey-all-night-long-2026-12-11",
       "title": "HOTLINE: Kyle Starkey (All Night Long)",
@@ -92,7 +40,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "fit": "ARMAN JOHN",
       "why": "A dedicated trance / hard-house / groove night with the bouncing energy of Arman John’s club sets.",
       "palette": "peach"
@@ -119,7 +67,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-11-20",
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-11"
     },
     {
       "id": "cowboyy-trix-2026-12-17",
@@ -177,7 +125,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "fit": "ARMAN JOHN",
       "why": "A looser crossover: Mall Grab leans house/techno rather than Arman John’s faster acid-trance sound.",
       "palette": "peach",
@@ -425,7 +373,7 @@
       "source": "Muziekgieterij",
       "curated": false,
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-11"
     },
     {
       "id": "scan-969aa3251bc16",
@@ -450,7 +398,7 @@
       "source": "Complex",
       "curated": false,
       "firstSeen": "2026-12-09",
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-11"
     },
     {
       "id": "scan-5c696c0c0c6a0",
@@ -498,7 +446,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-11"
     },
     {
       "id": "gallus-2027-01-28",
@@ -523,7 +471,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "fit": "PIXIES",
       "why": "Angular garage punk with direct, wiry live energy. A punchier fit for the Pixies side of your taste.",
       "palette": "cobalt"
@@ -603,7 +551,55 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-12-06",
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "id": "scan-106b4ef243ddf",
+      "title": "Mother's Cake",
+      "date": "2027-01-30",
+      "time": "20:30",
+      "city": "Eindhoven",
+      "venue": "Effenaar",
+      "country": "NL",
+      "category": "rock",
+      "styles": [
+        "grunge"
+      ],
+      "artists": [
+        "Mother's Cake"
+      ],
+      "type": "gig",
+      "url": "https://effenaar.nl/agenda/mothers-cake",
+      "status": "on-sale",
+      "note": "Matched from the official venue announcement; check the event page for the complete lineup.",
+      "source": "Effenaar",
+      "curated": false,
+      "firstSeen": "2026-12-11",
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "id": "scan-21e522d735c80",
+      "title": "Emre Fel",
+      "date": "2027-01-31",
+      "time": "20:00",
+      "city": "Eindhoven",
+      "venue": "Effenaar",
+      "country": "NL",
+      "category": "rock",
+      "styles": [
+        "indie rock"
+      ],
+      "artists": [
+        "Emre Fel"
+      ],
+      "type": "gig",
+      "url": "https://effenaar.nl/agenda/emre-fel",
+      "status": "on-sale",
+      "note": "Matched from the official venue announcement; check the event page for the complete lineup.",
+      "source": "Effenaar",
+      "curated": false,
+      "firstSeen": "2026-12-11",
+      "lastVerified": "2026-12-11"
     },
     {
       "id": "scan-ffd0f251466b8",
@@ -630,6 +626,30 @@
       "lastVerified": "2026-11-12"
     },
     {
+      "id": "scan-7e1f5af7104fb",
+      "title": "Kovacs",
+      "date": "2027-02-13",
+      "time": "20:15",
+      "city": "Eindhoven",
+      "venue": "Effenaar",
+      "country": "NL",
+      "category": "techno",
+      "styles": [
+        "techno"
+      ],
+      "artists": [
+        "Kovacs"
+      ],
+      "type": "club",
+      "url": "https://effenaar.nl/agenda/kovacs-13feb",
+      "status": "on-sale",
+      "note": "Matched from the official venue announcement; check the event page for the complete lineup.",
+      "source": "Effenaar",
+      "curated": false,
+      "firstSeen": "2026-12-11",
+      "lastVerified": "2026-12-11"
+    },
+    {
       "id": "scan-b78448e987e9e",
       "title": "HOTLINE presents 2HOT2PLAY / NYCO / Coûteux",
       "date": "2027-02-19",
@@ -652,7 +672,7 @@
       "source": "Complex",
       "curated": false,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-11"
     },
     {
       "id": "bettie-serveert-2027-02-20",
@@ -681,6 +701,30 @@
       "fit": "PIXIES",
       "why": "90s indie and loud–quiet alternative songwriting. Similar era and guitar energy to your Pixies reference.",
       "palette": "cobalt"
+    },
+    {
+      "id": "scan-cc9a8a27f3ef1",
+      "title": "KOLLEKTIV 01 | Intimate Affairs",
+      "date": "2027-02-20",
+      "time": "23:59",
+      "city": "Eindhoven",
+      "venue": "Effenaar",
+      "country": "NL",
+      "category": "trance",
+      "styles": [
+        "trance"
+      ],
+      "artists": [
+        "KOLLEKTIV 01 | Intimate Affairs"
+      ],
+      "type": "club",
+      "url": "https://effenaar.nl/agenda/kollektiv-01-intimate-affairs",
+      "status": "on-sale",
+      "note": "Matched from the official venue announcement; check the event page for the complete lineup.",
+      "source": "Effenaar",
+      "curated": false,
+      "firstSeen": "2026-12-11",
+      "lastVerified": "2026-12-11"
     },
     {
       "id": "bodega-2027-03-04",
@@ -760,7 +804,31 @@
       "source": "Complex",
       "curated": false,
       "firstSeen": "2026-12-08",
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "id": "scan-f2d5be7b5c2d2",
+      "title": "KOLLEKTIV 02 | MASCHINE X E-troit",
+      "date": "2027-03-06",
+      "time": "23:59",
+      "city": "Eindhoven",
+      "venue": "Effenaar",
+      "country": "NL",
+      "category": "trance",
+      "styles": [
+        "trance"
+      ],
+      "artists": [
+        "KOLLEKTIV 02 | MASCHINE X E-troit"
+      ],
+      "type": "club",
+      "url": "https://effenaar.nl/agenda/kollektiv-02-maschine-x-e-troit",
+      "status": "on-sale",
+      "note": "Matched from the official venue announcement; check the event page for the complete lineup.",
+      "source": "Effenaar",
+      "curated": false,
+      "firstSeen": "2026-12-11",
+      "lastVerified": "2026-12-11"
     },
     {
       "id": "slomosa-2027-03-07",
@@ -814,7 +882,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "fit": "HER NEW KNIFE",
       "why": "Dreamy shoegaze guitar washes and melancholy; a prettier, less abrasive cousin of Her New Knife.",
       "palette": "silver"
@@ -873,7 +941,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "fit": "PIXIES",
       "why": "Restless post-punk, jagged guitar attacks and immediate garage-rock energy.",
       "palette": "cobalt"
@@ -901,7 +969,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-10",
+      "lastVerified": "2026-12-11",
       "fit": "PIXIES",
       "why": "Shapeshifting indie / alternative rock with unexpected changes in energy and structure.",
       "palette": "cobalt"
@@ -982,7 +1050,7 @@
       "source": "Muziekgieterij",
       "curated": false,
       "firstSeen": "2026-12-09",
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-11"
     },
     {
       "id": "scan-4ac297fd06ea2",
@@ -1033,7 +1101,7 @@
       "source": "Complex",
       "curated": false,
       "firstSeen": "2026-12-02",
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-11"
     },
     {
       "id": "westside-cowboy-trix-2027-03-31",
@@ -1087,7 +1155,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-11"
     },
     {
       "id": "scan-5f0cf2ca180d3",
@@ -1136,7 +1204,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-11-15",
-      "lastVerified": "2026-12-10"
+      "lastVerified": "2026-12-11"
     },
     {
       "id": "scan-8e2b56f72c0ce",
