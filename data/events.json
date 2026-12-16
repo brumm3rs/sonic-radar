@@ -3,7 +3,7 @@
     "name": "SONIC RADAR / THE NOISE INDEX",
     "origin": "Maastricht",
     "seededAt": "2026-11-02",
-    "updatedAt": "2026-12-16T06:03:49+00:00",
+    "updatedAt": "2026-12-16T21:19:22+00:00",
     "sourcesChecked": 3,
     "mode": "automated scan",
     "notes": "Curated cross-border starting feed checked against official venue/promoter announcements on 02 Nov 2026. NL, BE and DE events included. Prices and ticket status are snapshots; always recheck the original page.",
@@ -33,7 +33,7 @@
       ],
       "type": "club",
       "url": "https://effenaar.nl/agenda/merol-16dec",
-      "status": "on-sale",
+      "status": "low-tickets",
       "note": "Matched from the official venue announcement; check the event page for the complete lineup.",
       "source": "Effenaar",
       "curated": false,
@@ -273,6 +273,32 @@
       "fit": "UNWIND",
       "why": "Another night by the UNWIND promoter. Check the organizer for the live-only lineup and updated ticket details.",
       "palette": "violet"
+    },
+    {
+      "id": "scan-e6cd5ada8c1d3",
+      "title": "Lone Assembly",
+      "date": "2027-01-13",
+      "time": "19:00",
+      "city": "Maastricht",
+      "venue": "Muziekgieterij",
+      "country": "NL",
+      "category": "rock",
+      "styles": [
+        "post-punk",
+        "darkwave",
+        "indie"
+      ],
+      "artists": [
+        "Lone Assembly"
+      ],
+      "type": "gig",
+      "url": "https://muziekgieterij.nl/event/lone-assembly-2027-01-13/",
+      "status": "on-sale",
+      "note": "Matched from the official venue announcement; check the event page for the complete lineup.",
+      "source": "Muziekgieterij",
+      "curated": false,
+      "firstSeen": "2026-12-16",
+      "lastVerified": "2026-12-16"
     },
     {
       "id": "scan-9bf41b39b409f",
@@ -1103,6 +1129,31 @@
       "palette": "cobalt",
       "doors": "19:30",
       "price": "€26"
+    },
+    {
+      "id": "scan-49f8c39ae6080",
+      "title": "Vive la Fête",
+      "date": "2027-04-03",
+      "time": "18:00",
+      "city": "Maastricht",
+      "venue": "Muziekgieterij",
+      "country": "NL",
+      "category": "rock",
+      "styles": [
+        "post-punk",
+        "indie"
+      ],
+      "artists": [
+        "Vive la Fête"
+      ],
+      "type": "gig",
+      "url": "https://muziekgieterij.nl/event/vive-la-fete-2027-04-03/",
+      "status": "on-sale",
+      "note": "Matched from the official venue announcement; check the event page for the complete lineup.",
+      "source": "Muziekgieterij",
+      "curated": false,
+      "firstSeen": "2026-12-16",
+      "lastVerified": "2026-12-16"
     },
     {
       "id": "scan-2607d17b4235f",
