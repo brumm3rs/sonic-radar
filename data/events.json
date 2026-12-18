@@ -3,7 +3,7 @@
     "name": "SONIC RADAR / THE NOISE INDEX",
     "origin": "Maastricht",
     "seededAt": "2026-11-02",
-    "updatedAt": "2026-12-17T18:00:16+00:00",
+    "updatedAt": "2026-12-18T05:45:11+00:00",
     "sourcesChecked": 3,
     "mode": "automated scan",
     "notes": "Curated cross-border starting feed checked against official venue/promoter announcements on 02 Nov 2026. NL, BE and DE events included. Prices and ticket status are snapshots; always recheck the original page.",
@@ -16,37 +16,6 @@
     ]
   },
   "events": [
-    {
-      "id": "cowboyy-trix-2026-12-17",
-      "title": "COWBOYY",
-      "date": "2026-12-17",
-      "time": null,
-      "venue": "Trix",
-      "city": "Antwerp",
-      "country": "BE",
-      "category": "rock",
-      "styles": [
-        "math rock",
-        "post-punk",
-        "art rock"
-      ],
-      "artists": [
-        "COWBOYY"
-      ],
-      "url": "https://www.trixonline.be/en/event/cowboyy-1",
-      "source": "Trix",
-      "status": "on-sale",
-      "type": "gig",
-      "note": "Spiky, unpredictable math/post-punk and sudden rhythmic turns. Best for the off-kilter side of Pixies.",
-      "fit": "PIXIES",
-      "why": "Spiky, unpredictable math/post-punk and sudden rhythmic turns. Best for the off-kilter side of Pixies.",
-      "curated": true,
-      "firstSeen": "2026-11-02",
-      "lastVerified": "2026-11-02",
-      "palette": "cobalt",
-      "doors": "19:30",
-      "price": "€5"
-    },
     {
       "id": "mall-grab-3-hour-set-2026-12-18",
       "title": "Mall Grab (3 Hour Set)",
@@ -72,7 +41,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-18",
       "fit": "ARMAN JOHN",
       "why": "A looser crossover: Mall Grab leans house/techno rather than Arman John’s faster acid-trance sound.",
       "palette": "peach",
@@ -274,7 +243,7 @@
       "source": "Muziekgieterij",
       "curated": false,
       "firstSeen": "2026-12-16",
-      "lastVerified": "2026-12-17"
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "scan-9bf41b39b409f",
@@ -346,7 +315,7 @@
       "source": "Muziekgieterij",
       "curated": false,
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-12-17"
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "scan-969aa3251bc16",
@@ -371,7 +340,7 @@
       "source": "Complex",
       "curated": false,
       "firstSeen": "2026-12-09",
-      "lastVerified": "2026-12-17"
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "scan-5c696c0c0c6a0",
@@ -419,7 +388,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-17"
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "gallus-2027-01-28",
@@ -444,7 +413,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-18",
       "fit": "PIXIES",
       "why": "Angular garage punk with direct, wiry live energy. A punchier fit for the Pixies side of your taste.",
       "palette": "cobalt"
@@ -473,7 +442,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-16",
+      "lastVerified": "2026-12-18",
       "fit": "PIXIES",
       "why": "Baggy/alternative rock history and unruly guitars rather than shoegaze; adjacent to your classic alt-rock reference.",
       "palette": "cobalt"
@@ -524,7 +493,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-12-06",
-      "lastVerified": "2026-12-17"
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "scan-106b4ef243ddf",
@@ -548,7 +517,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-12-11",
-      "lastVerified": "2026-12-17"
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "scan-21e522d735c80",
@@ -572,7 +541,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-12-11",
-      "lastVerified": "2026-12-17"
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "scan-ffd0f251466b8",
@@ -645,7 +614,7 @@
       "source": "Complex",
       "curated": false,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-17"
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "bettie-serveert-2027-02-20",
@@ -670,7 +639,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-18",
       "fit": "PIXIES",
       "why": "90s indie and loud–quiet alternative songwriting. Similar era and guitar energy to your Pixies reference.",
       "palette": "cobalt"
@@ -697,7 +666,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-12-11",
-      "lastVerified": "2026-12-17"
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "bodega-2027-03-04",
@@ -777,7 +746,7 @@
       "source": "Complex",
       "curated": false,
       "firstSeen": "2026-12-08",
-      "lastVerified": "2026-12-17"
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "scan-f2d5be7b5c2d2",
@@ -801,7 +770,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-12-11",
-      "lastVerified": "2026-12-17"
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "slomosa-2027-03-07",
@@ -855,7 +824,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-18",
       "fit": "HER NEW KNIFE",
       "why": "Dreamy shoegaze guitar washes and melancholy; a prettier, less abrasive cousin of Her New Knife.",
       "palette": "silver"
@@ -914,7 +883,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-18",
       "fit": "PIXIES",
       "why": "Restless post-punk, jagged guitar attacks and immediate garage-rock energy.",
       "palette": "cobalt"
@@ -942,7 +911,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-17",
+      "lastVerified": "2026-12-18",
       "fit": "PIXIES",
       "why": "Shapeshifting indie / alternative rock with unexpected changes in energy and structure.",
       "palette": "cobalt"
@@ -1049,7 +1018,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-12-08",
-      "lastVerified": "2026-12-17"
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "scan-fbbc0f6b504f4",
@@ -1074,7 +1043,7 @@
       "source": "Complex",
       "curated": false,
       "firstSeen": "2026-12-02",
-      "lastVerified": "2026-12-17"
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "westside-cowboy-trix-2027-03-31",
@@ -1129,7 +1098,7 @@
       "source": "Muziekgieterij",
       "curated": false,
       "firstSeen": "2026-12-16",
-      "lastVerified": "2026-12-17"
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "scan-2607d17b4235f",
@@ -1153,7 +1122,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-17"
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "scan-5f0cf2ca180d3",
@@ -1252,7 +1221,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-12-01",
-      "lastVerified": "2026-12-17"
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "scan-e7e3781465591",
