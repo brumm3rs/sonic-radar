@@ -3,7 +3,7 @@
     "name": "SONIC RADAR / THE NOISE INDEX",
     "origin": "Maastricht",
     "seededAt": "2026-11-02",
-    "updatedAt": "2026-12-18T05:45:11+00:00",
+    "updatedAt": "2026-12-18T17:48:30+00:00",
     "sourcesChecked": 3,
     "mode": "automated scan",
     "notes": "Curated cross-border starting feed checked against official venue/promoter announcements on 02 Nov 2026. NL, BE and DE events included. Prices and ticket status are snapshots; always recheck the original page.",
@@ -364,7 +364,7 @@
       "source": "Muziekgieterij",
       "curated": false,
       "firstSeen": "2026-11-18",
-      "lastVerified": "2026-11-18"
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "scan-ccc039979127e",
@@ -971,6 +971,30 @@
       "palette": "rust"
     },
     {
+      "id": "scan-2e19019994a38",
+      "title": "ADULT. + Kontravoid + Years of Denial",
+      "date": "2027-03-21",
+      "time": "15:00",
+      "city": "Eindhoven",
+      "venue": "Effenaar",
+      "country": "NL",
+      "category": "rock",
+      "styles": [
+        "darkwave"
+      ],
+      "artists": [
+        "ADULT. + Kontravoid + Years of Denial"
+      ],
+      "type": "gig",
+      "url": "https://effenaar.nl/agenda/adult-kontravoid",
+      "status": "on-sale",
+      "note": "Matched from the official venue announcement; check the event page for the complete lineup.",
+      "source": "Effenaar",
+      "curated": false,
+      "firstSeen": "2026-12-18",
+      "lastVerified": "2026-12-18"
+    },
+    {
       "id": "scan-c7e16e54e5683",
       "title": "Sex Mask",
       "date": "2027-03-22",
@@ -1074,6 +1098,30 @@
       "palette": "cobalt",
       "doors": "19:30",
       "price": "€26"
+    },
+    {
+      "id": "scan-6c3369a0dca96",
+      "title": "PALES",
+      "date": "2027-04-01",
+      "time": "20:00",
+      "city": "Eindhoven",
+      "venue": "Effenaar",
+      "country": "NL",
+      "category": "techno",
+      "styles": [
+        "industrial"
+      ],
+      "artists": [
+        "PALES"
+      ],
+      "type": "club",
+      "url": "https://effenaar.nl/agenda/pales",
+      "status": "on-sale",
+      "note": "Matched from the official venue announcement; check the event page for the complete lineup.",
+      "source": "Effenaar",
+      "curated": false,
+      "firstSeen": "2026-12-18",
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "scan-49f8c39ae6080",
@@ -1224,6 +1272,55 @@
       "lastVerified": "2026-12-18"
     },
     {
+      "id": "scan-0766c6de3e401",
+      "title": "Psychlona",
+      "date": "2027-05-13",
+      "time": "20:00",
+      "city": "Eindhoven",
+      "venue": "Effenaar",
+      "country": "NL",
+      "category": "rock",
+      "styles": [
+        "stoner rock",
+        "desert rock"
+      ],
+      "artists": [
+        "Psychlona"
+      ],
+      "type": "gig",
+      "url": "https://effenaar.nl/agenda/psychlona",
+      "status": "on-sale",
+      "note": "Matched from the official venue announcement; check the event page for the complete lineup.",
+      "source": "Effenaar",
+      "curated": false,
+      "firstSeen": "2026-12-18",
+      "lastVerified": "2026-12-18"
+    },
+    {
+      "id": "scan-d64012c059368",
+      "title": "Wildman + DRUM&BEEKER",
+      "date": "2027-05-15",
+      "time": "20:30",
+      "city": "Eindhoven",
+      "venue": "Effenaar",
+      "country": "NL",
+      "category": "rock",
+      "styles": [
+        "garage rock"
+      ],
+      "artists": [
+        "Wildman + DRUM&BEEKER"
+      ],
+      "type": "gig",
+      "url": "https://effenaar.nl/agenda/wildman-drum-beeker",
+      "status": "on-sale",
+      "note": "Matched from the official venue announcement; check the event page for the complete lineup.",
+      "source": "Effenaar",
+      "curated": false,
+      "firstSeen": "2026-12-18",
+      "lastVerified": "2026-12-18"
+    },
+    {
       "id": "scan-e7e3781465591",
       "title": "bdrmm",
       "date": "2027-05-17",
@@ -1247,6 +1344,30 @@
       "curated": false,
       "firstSeen": "2026-11-17",
       "lastVerified": "2026-11-20"
+    },
+    {
+      "id": "scan-e43205f5c808d",
+      "title": "Midsummer Prog 2027",
+      "date": "2027-06-25",
+      "time": null,
+      "city": "Maastricht",
+      "venue": "Muziekgieterij",
+      "country": "NL",
+      "category": "rock",
+      "styles": [
+        "art rock"
+      ],
+      "artists": [
+        "Midsummer Prog 2027"
+      ],
+      "type": "gig",
+      "url": "https://muziekgieterij.nl/event/midsummer-prog-2027-2027-06-25/",
+      "status": "on-sale",
+      "note": "Matched from the official venue announcement; check the event page for the complete lineup.",
+      "source": "Muziekgieterij",
+      "curated": false,
+      "firstSeen": "2026-12-18",
+      "lastVerified": "2026-12-18"
     },
     {
       "id": "complex-festival-2027-2027-07-24",
