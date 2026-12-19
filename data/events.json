@@ -3,7 +3,7 @@
     "name": "SONIC RADAR / THE NOISE INDEX",
     "origin": "Maastricht",
     "seededAt": "2026-11-02",
-    "updatedAt": "2026-12-19T05:36:35+00:00",
+    "updatedAt": "2026-12-19T17:14:35+00:00",
     "sourcesChecked": 3,
     "mode": "automated scan",
     "notes": "Curated cross-border starting feed checked against official venue/promoter announcements on 02 Nov 2026. NL, BE and DE events included. Prices and ticket status are snapshots; always recheck the original page.",
@@ -764,7 +764,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-11-02",
+      "lastVerified": "2026-12-19",
       "fit": "QOTSA",
       "why": "Massive Norwegian desert-rock riffs, warm fuzz and a swinging low-end. The clearest QOTSA connection in the feed.",
       "palette": "rust"
