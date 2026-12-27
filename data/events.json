@@ -3,7 +3,7 @@
     "name": "SONIC RADAR / THE NOISE INDEX",
     "origin": "Maastricht",
     "seededAt": "2026-11-02",
-    "updatedAt": "2026-12-26T17:48:40+00:00",
+    "updatedAt": "2026-12-27T06:18:13+00:00",
     "sourcesChecked": 3,
     "mode": "automated scan",
     "notes": "Curated cross-border starting feed checked against official venue/promoter announcements on 02 Nov 2026. NL, BE and DE events included. Prices and ticket status are snapshots; always recheck the original page.",
@@ -16,30 +16,6 @@
     ]
   },
   "events": [
-    {
-      "id": "scan-38a9c46f0d4b4",
-      "title": "Legends of Rock Tribute Festival XL",
-      "date": "2026-12-26",
-      "time": "16:30",
-      "city": "Eindhoven",
-      "venue": "Effenaar",
-      "country": "NL",
-      "category": "rock",
-      "styles": [
-        "indie"
-      ],
-      "artists": [
-        "Legends of Rock Tribute Festival XL"
-      ],
-      "type": "festival",
-      "url": "https://effenaar.nl/agenda/legends-rock-tribute-festival-xl-0",
-      "status": "on-sale",
-      "note": "Matched from the official venue announcement; check the event page for the complete lineup.",
-      "source": "Effenaar",
-      "curated": false,
-      "firstSeen": "2026-11-20",
-      "lastVerified": "2026-11-27"
-    },
     {
       "id": "scan-a486b6c7631e4",
       "title": "The Dirty Daddies",
@@ -236,7 +212,7 @@
       "source": "Muziekgieterij",
       "curated": false,
       "firstSeen": "2026-11-07",
-      "lastVerified": "2026-12-26"
+      "lastVerified": "2026-12-27"
     },
     {
       "id": "scan-969aa3251bc16",
@@ -261,7 +237,7 @@
       "source": "Complex",
       "curated": false,
       "firstSeen": "2026-12-09",
-      "lastVerified": "2026-12-26"
+      "lastVerified": "2026-12-27"
     },
     {
       "id": "scan-5c696c0c0c6a0",
@@ -285,7 +261,7 @@
       "source": "Muziekgieterij",
       "curated": false,
       "firstSeen": "2026-11-18",
-      "lastVerified": "2026-12-26"
+      "lastVerified": "2026-12-27"
     },
     {
       "id": "scan-ccc039979127e",
@@ -309,7 +285,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-26"
+      "lastVerified": "2026-12-27"
     },
     {
       "id": "gallus-2027-01-28",
@@ -334,7 +310,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-27",
       "fit": "PIXIES",
       "why": "Angular garage punk with direct, wiry live energy. A punchier fit for the Pixies side of your taste.",
       "palette": "cobalt"
@@ -414,7 +390,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-12-06",
-      "lastVerified": "2026-12-26"
+      "lastVerified": "2026-12-27"
     },
     {
       "id": "scan-106b4ef243ddf",
@@ -438,7 +414,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-12-11",
-      "lastVerified": "2026-12-26"
+      "lastVerified": "2026-12-27"
     },
     {
       "id": "scan-21e522d735c80",
@@ -462,7 +438,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-12-11",
-      "lastVerified": "2026-12-26"
+      "lastVerified": "2026-12-27"
     },
     {
       "id": "scan-ffd0f251466b8",
@@ -535,7 +511,7 @@
       "source": "Complex",
       "curated": false,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-26"
+      "lastVerified": "2026-12-27"
     },
     {
       "id": "bettie-serveert-2027-02-20",
@@ -587,7 +563,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-12-11",
-      "lastVerified": "2026-12-26"
+      "lastVerified": "2026-12-27"
     },
     {
       "id": "bodega-2027-03-04",
@@ -667,7 +643,7 @@
       "source": "Complex",
       "curated": false,
       "firstSeen": "2026-12-08",
-      "lastVerified": "2026-12-26"
+      "lastVerified": "2026-12-27"
     },
     {
       "id": "scan-f2d5be7b5c2d2",
@@ -691,7 +667,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-12-11",
-      "lastVerified": "2026-12-26"
+      "lastVerified": "2026-12-27"
     },
     {
       "id": "slomosa-2027-03-07",
@@ -716,7 +692,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-27",
       "fit": "QOTSA",
       "why": "Massive Norwegian desert-rock riffs, warm fuzz and a swinging low-end. The clearest QOTSA connection in the feed.",
       "palette": "rust"
@@ -745,7 +721,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-27",
       "fit": "HER NEW KNIFE",
       "why": "Dreamy shoegaze guitar washes and melancholy; a prettier, less abrasive cousin of Her New Knife.",
       "palette": "silver"
@@ -804,7 +780,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-27",
       "fit": "PIXIES",
       "why": "Restless post-punk, jagged guitar attacks and immediate garage-rock energy.",
       "palette": "cobalt"
@@ -832,7 +808,7 @@
       "country": "NL",
       "curated": true,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-26",
+      "lastVerified": "2026-12-27",
       "fit": "PIXIES",
       "why": "Shapeshifting indie / alternative rock with unexpected changes in energy and structure.",
       "palette": "cobalt"
@@ -913,7 +889,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-12-18",
-      "lastVerified": "2026-12-26"
+      "lastVerified": "2026-12-27"
     },
     {
       "id": "scan-c7e16e54e5683",
@@ -988,7 +964,7 @@
       "source": "Complex",
       "curated": false,
       "firstSeen": "2026-12-02",
-      "lastVerified": "2026-12-26"
+      "lastVerified": "2026-12-27"
     },
     {
       "id": "westside-cowboy-trix-2027-03-31",
@@ -1042,7 +1018,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-12-18",
-      "lastVerified": "2026-12-26"
+      "lastVerified": "2026-12-27"
     },
     {
       "id": "scan-49f8c39ae6080",
@@ -1091,7 +1067,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-11-02",
-      "lastVerified": "2026-12-26"
+      "lastVerified": "2026-12-27"
     },
     {
       "id": "scan-d09c3c8849ffd",
@@ -1116,7 +1092,7 @@
       "source": "Complex",
       "curated": false,
       "firstSeen": "2026-12-22",
-      "lastVerified": "2026-12-26"
+      "lastVerified": "2026-12-27"
     },
     {
       "id": "scan-5f0cf2ca180d3",
@@ -1140,7 +1116,7 @@
       "source": "Muziekgieterij",
       "curated": false,
       "firstSeen": "2026-11-19",
-      "lastVerified": "2026-12-26"
+      "lastVerified": "2026-12-27"
     },
     {
       "id": "scan-9e7fc7bfe2a77",
@@ -1166,7 +1142,7 @@
       "source": "Muziekgieterij",
       "curated": false,
       "firstSeen": "2026-12-26",
-      "lastVerified": "2026-12-26"
+      "lastVerified": "2026-12-27"
     },
     {
       "id": "scan-518f83cf06a0c",
@@ -1191,7 +1167,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-11-15",
-      "lastVerified": "2026-12-22"
+      "lastVerified": "2026-12-27"
     },
     {
       "id": "scan-8e2b56f72c0ce",
@@ -1266,7 +1242,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-12-18",
-      "lastVerified": "2026-12-26"
+      "lastVerified": "2026-12-27"
     },
     {
       "id": "scan-d64012c059368",
@@ -1290,7 +1266,7 @@
       "source": "Effenaar",
       "curated": false,
       "firstSeen": "2026-12-18",
-      "lastVerified": "2026-12-26"
+      "lastVerified": "2026-12-27"
     },
     {
       "id": "scan-e7e3781465591",
